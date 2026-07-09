@@ -1,69 +1,89 @@
 @import url('https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     width: 100%;
     height: 100vh;
-    background-color:#cfcfcf;
+    background-color: #cfcfcf;
     display: flex;
     justify-content: center;
     align-items: center;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
-.container{
+
+.container {
     width: 70%;
     height: 80%;
     border-radius: 100px;
     background-color: #f1f1f2;
-      display: flex;
+    display: flex;
     justify-content: space-around;
     align-items: center;
 }
-.action{
-   
+
+.action {
+
     width: 200px;
     height: 80%;
     background-color: #FFFFFF;
     display: flex;
     border-radius: 40px;
-       justify-content: center;
+    justify-content: center;
     align-items: center;
     flex-direction: column;
     color: #9D9890;
 }
-.action p{
+
+.action p {
     margin-bottom: 20px;
     color: #979389;
 }
-.reset{
-      width: 150px;
+
+.reset {
+    width: 150px;
     height: 50px;
     border: none;
     border-radius: 15px;
-    margin-bottom: 50px;
+    margin-bottom: 30px;
     background-color: #FFDAD6;
     color: #A92D34;
-     display: flex;
+    display: flex;
     justify-content: space-around;
     align-items: center;
     padding: 0px 40px;
 }
-    
 
-.reset i{
+
+.reset i {
     transition: all 0.5s ease-in-out;
 }
-.reset:hover i{
-transform: rotate(360deg);
+
+.reset:hover i {
+    transform: rotate(360deg);
 }
-.app{
+
+.mode {
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 15px;
+    background-color: black;
+    color: white;
+    margin-bottom: 20px;
+}
+.mode i {
+margin-right: 5px;
+}
+
+.app {
     text-align: center;
-     font-family: Plus Jakarta Sans;
-      display: flex;
+    font-family: Plus Jakarta Sans;
+    display: flex;
     justify-content: start;
     align-items: center;
     flex-direction: column;
@@ -71,16 +91,18 @@ transform: rotate(360deg);
     width: 500px;
     height: 80%;
 }
-.do{
+
+.do {
     width: 300px;
     height: 300px;
     background-color: #DBB744;
     border-radius: 200px;
-     display: flex;
+    display: flex;
     justify-content: center;
-    align-items: center;    
+    align-items: center;
 }
-.do button{
+
+.do button {
     border: none;
     width: 100px;
     height: 100px;
@@ -90,19 +112,20 @@ transform: rotate(360deg);
 }
 
 
-.st{
-   width: 200px;
+.st {
+    width: 200px;
     height: 80%;
     background-color: #FFFFFF;
     display: flex;
     border-radius: 40px;
-     justify-content: center;
+    justify-content: center;
     align-items: center;
     gap: 10px;
     color: #9D9890;
     flex-direction: column;
 }
-.text{
+
+.text {
     width: 150px;
     background-color: #EEEEF0;
     border-radius: 15px;
@@ -113,22 +136,24 @@ transform: rotate(360deg);
     align-items: center;
 }
 
-.text p{
+.text p {
     text-align: center;
     font-size: 14px;
     line-height: 1.5;
 }
-@media (max-width: 1300px){
-.container{
-    padding: 0px 10px;
-     width: 95%;
-    height: 80%;
 
+@media (max-width: 1300px) {
+    .container {
+        padding: 0px 10px;
+        width: 95%;
+        height: 80%;
+
+    }
 }
-}
+
 @media (max-width: 768px) {
 
-    .container{
+    .container {
         width: 95%;
         height: auto;
         padding: 30px 20px;
@@ -136,47 +161,47 @@ transform: rotate(360deg);
     }
 
     .action,
-    .st{
+    .st {
         width: 160px;
         height: 350px;
     }
 
-    .app{
+    .app {
         width: 300px;
         gap: 50px;
     }
 
-    .do{
+    .do {
         width: 220px;
         height: 220px;
     }
 
-    .do button{
+    .do button {
         width: 80px;
         height: 80px;
         font-size: 40px;
     }
 
-    .text{
+    .text {
         width: 120px;
         height: 60px;
     }
 
-    .reset{
+    .reset {
         width: 120px;
         height: 45px;
         padding: 0 20px;
     }
 }
 
-@media (max-width: 580px){
+@media (max-width: 580px) {
 
-    body{
+    body {
         height: auto;
         padding: 20px 0;
     }
 
-    .container{
+    .container {
         width: 95%;
         height: auto;
         flex-direction: column;
@@ -185,44 +210,74 @@ transform: rotate(360deg);
         padding: 25px 15px;
     }
 
-    .app{
+    .app {
         order: 1;
         width: 100%;
         gap: 30px;
     }
 
-    .action{
+    .action {
         order: 2;
         width: 100%;
         height: auto;
         padding: 25px 0;
     }
 
-    .st{
+    .st {
         order: 3;
         width: 100%;
         height: auto;
         padding: 25px 0;
     }
 
-    .do{
+    .do {
         width: 180px;
         height: 180px;
     }
 
-    .do button{
+    .do button {
         width: 70px;
         height: 70px;
         font-size: 35px;
     }
 
-    .text{
+    .text {
         width: 90%;
         height: 55px;
     }
 
-    .reset{
+    .reset {
         width: 150px;
         margin-bottom: 20px;
     }
+}
+
+body.dark {
+    background: #131314;
+    color: white;
+}
+.dark .container{
+    background-color: #1B1B1B;
+}
+
+.dark .action{
+    color: #BFB5A1;
+    background-color: #201F20;
+}
+.dark .reset{
+    background-color: #93000A;
+    color: #FDD6D2;
+}
+.dark .do{
+background-color: #DCB947;
+}
+.dark .do button{
+    background-color: #3C2F00;
+}
+.dark .st{
+    color: #BFB5A1;
+    background-color: #201F20;
+}
+.dark .text {
+    background-color: #131314;
 }
